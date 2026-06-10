@@ -1,4 +1,4 @@
-package com.legal.sections.legal_sections
+package com.legal.sections
 
 import io.flutter.embedding.android.FlutterActivity
 
