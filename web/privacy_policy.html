@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Privacy Policy - Legal Sections</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg-color: #0f172a;
+      --card-bg: rgba(30, 41, 59, 0.7);
+      --card-border: rgba(255, 255, 255, 0.08);
+      --accent-color: #d97706; /* Bronze/Amber accent */
+      --text-primary: #f8fafc;
+      --text-secondary: #94a3b8;
+      --glow-color: rgba(217, 119, 6, 0.15);
+      --transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      background-color: var(--bg-color);
+      background-image: 
+        radial-gradient(circle at 10% 20%, rgba(217, 119, 6, 0.05) 0%, transparent 40%),
+        radial-gradient(circle at 90% 80%, rgba(15, 23, 42, 0.8) 0%, transparent 50%);
+      background-attachment: fixed;
+      color: var(--text-primary);
+      line-height: 1.6;
+      padding: 40px 20px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+    }
+
+    .container {
+      max-width: 800px;
+      width: 100%;
+      background: var(--card-bg);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border: 1px solid var(--card-border);
+      border-radius: 24px;
+      padding: 48px;
+      box-shadow: 0 20px 40px rgba(0, 0, 0, 0.3), 
+                  0 0 50px var(--glow-color);
+      animation: fadeIn 0.8s ease-out;
+    }
+
+    @keyframes fadeIn {
+      from {
+        opacity: 0;
+        transform: translateY(20px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    header {
+      text-align: center;
+      margin-bottom: 40px;
+      border-bottom: 1px solid var(--card-border);
+      padding-bottom: 24px;
+    }
+
+    .app-icon {
+      width: 64px;
+      height: 64px;
+      background: linear-gradient(135deg, var(--accent-color), #b45309);
+      border-radius: 16px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 16px;
+      box-shadow: 0 8px 16px rgba(217, 119, 6, 0.3);
+    }
+
+    .app-icon svg {
+      width: 32px;
+      height: 32px;
+      fill: #fff;
+    }
+
+    h1 {
+      font-family: 'Outfit', sans-serif;
+      font-weight: 800;
+      font-size: 2.5rem;
+      letter-spacing: -0.02em;
+      margin-bottom: 8px;
+      background: linear-gradient(135deg, #fff 0%, #cbd5e1 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    .last-updated {
+      font-size: 0.9rem;
+      color: var(--accent-color);
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+    }
+
+    section {
+      margin-bottom: 32px;
+    }
+
+    h2 {
+      font-family: 'Outfit', sans-serif;
+      font-size: 1.4rem;
+      font-weight: 600;
+      color: #fff;
+      margin-bottom: 12px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    h2::before {
+      content: '';
+      display: inline-block;
+      width: 4px;
+      height: 20px;
+      background-color: var(--accent-color);
+      border-radius: 2px;
+    }
+
+    p {
+      color: var(--text-secondary);
+      font-size: 1rem;
+      margin-bottom: 16px;
+    }
+
+    ul {
+      margin-left: 20px;
+      margin-bottom: 16px;
+      color: var(--text-secondary);
+    }
+
+    li {
+      margin-bottom: 8px;
+    }
+
+    .badge {
+      display: inline-block;
+      padding: 6px 12px;
+      background: rgba(217, 119, 6, 0.1);
+      border: 1px solid rgba(217, 119, 6, 0.2);
+      border-radius: 8px;
+      color: var(--accent-color);
+      font-weight: 600;
+      font-size: 0.85rem;
+      margin-bottom: 16px;
+    }
+
+    footer {
+      text-align: center;
+      margin-top: 40px;
+      padding-top: 24px;
+      border-top: 1px solid var(--card-border);
+      font-size: 0.85rem;
+      color: var(--text-secondary);
+    }
+
+    footer a {
+      color: var(--accent-color);
+      text-decoration: none;
+      transition: var(--transition);
+    }
+
+    footer a:hover {
+      text-decoration: underline;
+    }
+
+    @media (max-width: 600px) {
+      body {
+        padding: 20px 10px;
+      }
+      .container {
+        padding: 24px;
+        border-radius: 16px;
+      }
+      h1 {
+        font-size: 1.8rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="app-icon">
+        <svg viewBox="0 0 24 24">
+          <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 15h-2v-6h2v6zm0-8h-2V7h2v2z"/>
+        </svg>
+      </div>
+      <h1>Privacy Policy</h1>
+      <div class="last-updated">Last Updated: June 2026</div>
+    </header>
+
+    <main>
+      <section>
+        <span class="badge">100% Offline & Private</span>
+        <p>Your privacy is of paramount importance to us. This Privacy Policy outlines the design principles and data practices of the <strong>Legal Sections</strong> mobile application.</p>
+      </section>
+
+      <section>
+        <h2>1. Data Collection & Processing</h2>
+        <p><strong>Legal Sections</strong> is built with a strict offline-first design philosophy. </p>
+        <ul>
+          <li><strong>No Personal Information:</strong> We do not require, collect, or store any personal identifier (such as names, email addresses, phone numbers, or account registrations). You can use the entire app without creating an account.</li>
+          <li><strong>No Telemetry or Analytics:</strong> We do not run any third-party telemetry, usage trackers, crash reporters, or user behavior trackers.</li>
+          <li><strong>No Advertisements:</strong> The application does not integrate any ad networks or profiling tools.</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>2. Local Device Storage</h2>
+        <p>All data generated during your usage of the app remains exclusively on your own physical device. This includes:</p>
+        <ul>
+          <li>Your reading progress and completed lessons.</li>
+          <li>Your quiz scores, histories, and metrics.</li>
+          <li>Your bookmarked articles, sections, and notes.</li>
+        </ul>
+        <p>This data is stored using local sandbox key-value systems (like SharedPreferences on Android and NSUserDefaults on iOS). It is never sent to any external server or shared with any third party.</p>
+      </section>
+
+      <section>
+        <h2>3. Data Deletion</h2>
+        <p>Since all data is stored on your device, you are in complete control of your data. You can delete all your progress, bookmarks, and local cache at any time by:</p>
+        <ul>
+          <li>Using the <strong>"Reset Progress & Cache"</strong> option in the app settings screen.</li>
+          <li>Clearing the app storage/cache through your mobile OS application settings.</li>
+          <li>Uninstalling the application from your device, which automatically purges all sandboxed data.</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>4. Changes to This Policy</h2>
+        <p>We may update our Privacy Policy from time to time. However, because our app is entirely local, any changes to this policy will not change the fact that we do not collect or transmit your personal data.</p>
+      </section>
+
+      <section>
+        <h2>5. Contact Us</h2>
+        <p>If you have any questions or feedback regarding our privacy practices, please feel free to reach out via our repository contact points or developer channels.</p>
+      </section>
+    </main>
+
+    <footer>
+      <p>&copy; 2026 Legal Sections. Created with commitment to digital privacy.</p>
+    </footer>
+  </div>
+</body>
+</html>
