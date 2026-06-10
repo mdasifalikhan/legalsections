@@ -1,0 +1,47 @@
+========================================
+  GOOGLE PLAY STORE LISTING
+  App: Legal Sections
+  Package: com.legal.sections
+========================================
+
+
+--- SHORT DESCRIPTION (80 chars max) ---
+
+Learn Indian Law offline — BNS, BNSS, BSA, Constitution. Quizzes & interview prep.
+
+
+--- FULL DESCRIPTION (4000 chars max) ---
+
+Legal Sections is a premium, distraction-free legal education app designed for law students, advocates, judicial aspirants, and UPSC candidates preparing for Indian law examinations.
+
+Master the latest Indian legal codes — Bharatiya Nyaya Sanhita (BNS), Bharatiya Nagarik Suraksha Sanhita (BNSS), Bharatiya Sakshya Adhiniyam (BSA), and the Constitution of India — through structured lessons, interactive quizzes, and practical interview preparation.
+
+📚 STRUCTURED LEARNING PATH
+Study through carefully organized modules covering Constitutional Law, Criminal Law, Criminal Procedure, and Evidence Law. Each lesson links legacy IPC/CrPC sections to their modern BNS/BNSS equivalents with real-world explanations and landmark case references.
+
+📝 PRACTICE QUIZZES
+Test your knowledge with topic-wise quizzes. Track your scores, review explanations, and identify areas that need improvement. Every question is mapped to specific legal provisions for deeper understanding.
+
+🎤 INTERVIEW PREPARATION
+Prepare for judicial services, law firm interviews, and viva voce examinations with curated questions and model answers covering key legal concepts.
+
+📖 RESOURCE DESK
+Access essential Latin legal maxims (Actus Reus, Mens Rea, Res Judicata, and more), recommended reference books by leading authors like Dr. D.D. Basu and Ratanlal & Dhirajlal, and links to official research databases including Indian Kanoon, e-Courts, and the Legislative Department portal.
+
+🔖 BOOKMARKS & PROGRESS TRACKING
+Bookmark important sections for quick reference. Track your learning progress with visual indicators showing completion percentage across all modules and lessons.
+
+🌙 ELEGANT DARK & LIGHT THEMES
+Study comfortably with beautifully crafted dark and light modes. The premium glass-morphism design provides a focused, modern reading experience.
+
+🔒 100% OFFLINE & PRIVATE
+Legal Sections works entirely offline with zero internet dependency. There are no ads, no trackers, no analytics, no user accounts, and no data collection of any kind. Your reading history, bookmarks, and quiz scores stay exclusively on your device — never uploaded anywhere.
+
+Built for:
+• Law students (LLB, LLM)
+• Judicial services aspirants
+• UPSC & civil services candidates
+• Practicing advocates
+• Anyone seeking to understand Indian law
+
+Download Legal Sections and begin your journey toward legal mastery — anytime, anywhere, without distractions.
